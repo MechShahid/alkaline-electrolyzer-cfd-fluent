@@ -20,12 +20,6 @@ The model includes laminar liquid-channel flow, Faraday-law-based hydrogen gener
 
 \## Model Scope
 
-
-
-\## Model Scope
-
-
-
 Included physics:
 
 
@@ -93,7 +87,6 @@ Not included:
 
 
 \## Verification Summary
-
 
 
 The model was internally verified using analytical and balance-based checks:
